@@ -1,0 +1,23 @@
+Library Login from:
+Introduction:
+The Library Login Form serves as the primary gateway for patrons to access the Integrated Library System (ILS). This interface allows users to manage their digital profiles, renew physical books, access e-books, and view overdue fines. It acts as the bridge between the public-facing catalog and the user’s private records.
+
+Purpose:
+The primary purpose of this module is to authenticate users and authorize access to restricted library services. By implementing a standardized login, the library ensures that sensitive data (like borrowing history and contact information) is only accessible to the rightful owner.
+
+Scope:
+In-Scope: User authentication (Login), credential recovery (Forgot PIN), session persistence (Remember Me), and basic account locking mechanisms.
+Out-of-Scope: User registration (typically done in person at the library), physical card printing, or internal staff administrative panels.
+
+Functional Requirements:
+User Identification: The system must accept a unique identifier, such as a Library Card Number or a registered Email Address.
+Authentication: The system must validate the user's PIN or Password against the encrypted database record.
+Session Management: Users should have the option to select a "Remember Me" checkbox to stay logged in on trusted devices.
+Error Handling: The system must display clear, non-specific error messages (e.g., "Invalid credentials") to prevent account harvesting.
+Recovery Path: A "Forgot PIN/Password" link must be visible to allow users to reset their credentials via email.
+
+Non-Functional Requirements:
+Security: All data must be transmitted over HTTPS. Passwords must be hashed and salted.
+Accessibility: The form must comply with WCAG 2.1 Level AA (e.g., proper input labels, screen reader compatibility, and high color contrast).
+Responsiveness: The UI must adapt seamlessly to desktops, tablets, and smartphones.
+Performance: The authentication process should take less than 2 seconds under normal load.
